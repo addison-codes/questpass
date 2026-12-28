@@ -64,6 +64,7 @@ export default buildConfig({
     pool: {
       connectionString: process.env.POSTGRES_URL || '',
     },
+    push: false,
   }),
   collections: [Pages, Posts, Media, Categories, Users, PassRequests],
   cors: [getServerSideURL()].filter(Boolean),

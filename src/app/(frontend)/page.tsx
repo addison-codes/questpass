@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getPayload } from 'payload'
 
+export const revalidate = 60
+
 export const metadata: Metadata = {
   title: 'Quest Pass Charities — Give a Family a Day to Just Play',
   description:

@@ -4,6 +4,8 @@ import type { Metadata } from 'next'
 import { getPayload } from 'payload'
 import configPromise from '@payload-config'
 
+export const revalidate = 60
+
 export const metadata: Metadata = {
   title: 'Gaming & Events',
   description:
