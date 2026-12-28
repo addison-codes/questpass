@@ -246,6 +246,7 @@ export default async function HomePage() {
             <MediaFrame
               aspect="4/3"
               badge="Stock Photo · 4:3"
+              media={siteMedia.gamingPhoto}
               badgeClassName="bg-quest-gold text-on-quest-gold"
               icon="gamepad"
               title="Friendly charity gaming stream"
