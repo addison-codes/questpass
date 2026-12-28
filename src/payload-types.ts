@@ -72,6 +72,7 @@ export interface Config {
     media: Media;
     categories: Category;
     users: User;
+    'pass-requests': PassRequest;
     redirects: Redirect;
     forms: Form;
     'form-submissions': FormSubmission;
@@ -94,6 +95,7 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
+    'pass-requests': PassRequestsSelect<false> | PassRequestsSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     forms: FormsSelect<false> | FormsSelect<true>;
     'form-submissions': FormSubmissionsSelect<false> | FormSubmissionsSelect<true>;
@@ -783,6 +785,23 @@ export interface Form {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pass-requests".
+ */
+export interface PassRequest {
+  id: number;
+  caregiverName: string;
+  email: string;
+  phone?: string | null;
+  familySizeAndAges: string;
+  outingIdea: 'Zoo' | 'Museum' | 'Trampoline Park' | 'Park & Lunch' | 'Big Day Trip' | 'Surprise Us';
+  preferredTiming?: string | null;
+  needsSupport?: boolean | null;
+  notes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
  */
 export interface Redirect {
@@ -990,6 +1009,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'users';
         value: number | User;
+      } | null)
+    | ({
+        relationTo: 'pass-requests';
+        value: number | PassRequest;
       } | null)
     | ({
         relationTo: 'redirects';
@@ -1355,6 +1378,22 @@ export interface UsersSelect<T extends boolean = true> {
         createdAt?: T;
         expiresAt?: T;
       };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pass-requests_select".
+ */
+export interface PassRequestsSelect<T extends boolean = true> {
+  caregiverName?: T;
+  email?: T;
+  phone?: T;
+  familySizeAndAges?: T;
+  outingIdea?: T;
+  preferredTiming?: T;
+  needsSupport?: T;
+  notes?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
