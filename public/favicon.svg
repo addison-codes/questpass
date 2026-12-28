@@ -1,23 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1000" height="1000"><style>
-    #light-icon {
-      display: inline;
-    }
-    #dark-icon {
-      display: none;
-    }
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Quest Pass Charities Icon</title>
+  <desc id="icon-desc">Flat geometric icon featuring a Skyrim-inspired gold quest marker in front of three compact horizontal fanned event tickets.</desc>
 
-    @media (prefers-color-scheme: dark) {
-      #light-icon {
-        display: none;
-      }
-      #dark-icon {
-        display: inline;
-      }
-    }
-  </style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1059)"><rect width="1000" height="1000" fill="#000000"></rect><g transform="matrix(5,0,0,5,192.5,150)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="123" height="140"><svg width="123" height="140" viewBox="0 0 123 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M60.2569 118.758L18.9035 94.9917C18.4016 94.6917 18.067 94.1583 18.067 93.5583V56.825C18.067 56.1917 18.7696 55.7917 19.3049 56.0917L67.3164 83.6917C67.9855 84.0917 68.822 83.5917 68.822 82.825V64.925C68.822 64.225 68.4539 63.5583 67.8182 63.1917L10.0707 29.9917C9.56883 29.6917 8.89968 29.6917 8.39782 29.9917L0.836436 34.3583C0.334574 34.6583 0 35.1917 0 35.7917V104.025C0 104.625 0.334574 105.158 0.836436 105.458L60.1565 139.592C60.6583 139.892 61.3275 139.892 61.8293 139.592L111.647 110.925C112.317 110.525 112.317 109.592 111.647 109.192L96.1232 100.258C95.4875 99.8917 94.7515 99.8917 94.1158 100.258L61.9632 118.758C61.4613 119.058 60.7922 119.058 60.2903 118.758H60.2569Z" fill="white"></path>
-<path d="M121.149 34.325L61.8294 0.225C61.3275 -0.075 60.6584 -0.075 60.1565 0.225L28.8069 18.2583C28.1378 18.6583 28.1378 19.5917 28.8069 19.9917L44.1973 28.8583C44.833 29.225 45.5691 29.225 46.2048 28.8583L60.2569 20.7917C60.7588 20.4917 61.4279 20.4917 61.9298 20.7917L103.283 44.5583C103.785 44.8583 104.12 45.3917 104.12 45.9917V82.8917C104.12 83.5917 104.488 84.2583 105.123 84.625L120.514 93.4583C121.183 93.8583 122.019 93.3583 122.019 92.5917V35.7917C122.019 35.1917 121.685 34.6583 121.183 34.3583L121.149 34.325Z" fill="white"></path>
-</svg></svg></g></g><defs><clipPath id="SvgjsClipPath1059"><rect width="1000" height="1000" x="0" y="0" rx="350" ry="350"></rect></clipPath></defs></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1060)"><rect width="1000" height="1000" fill="#000000"></rect><g transform="matrix(5,0,0,5,192.5,150)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="123" height="140"><svg width="123" height="140" viewBox="0 0 123 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M60.2569 118.758L18.9035 94.9917C18.4016 94.6917 18.067 94.1583 18.067 93.5583V56.825C18.067 56.1917 18.7696 55.7917 19.3049 56.0917L67.3164 83.6917C67.9855 84.0917 68.822 83.5917 68.822 82.825V64.925C68.822 64.225 68.4539 63.5583 67.8182 63.1917L10.0707 29.9917C9.56883 29.6917 8.89968 29.6917 8.39782 29.9917L0.836436 34.3583C0.334574 34.6583 0 35.1917 0 35.7917V104.025C0 104.625 0.334574 105.158 0.836436 105.458L60.1565 139.592C60.6583 139.892 61.3275 139.892 61.8293 139.592L111.647 110.925C112.317 110.525 112.317 109.592 111.647 109.192L96.1232 100.258C95.4875 99.8917 94.7515 99.8917 94.1158 100.258L61.9632 118.758C61.4613 119.058 60.7922 119.058 60.2903 118.758H60.2569Z" fill="white"></path>
-<path d="M121.149 34.325L61.8294 0.225C61.3275 -0.075 60.6584 -0.075 60.1565 0.225L28.8069 18.2583C28.1378 18.6583 28.1378 19.5917 28.8069 19.9917L44.1973 28.8583C44.833 29.225 45.5691 29.225 46.2048 28.8583L60.2569 20.7917C60.7588 20.4917 61.4279 20.4917 61.9298 20.7917L103.283 44.5583C103.785 44.8583 104.12 45.3917 104.12 45.9917V82.8917C104.12 83.5917 104.488 84.2583 105.123 84.625L120.514 93.4583C121.183 93.8583 122.019 93.3583 122.019 92.5917V35.7917C122.019 35.1917 121.685 34.6583 121.183 34.3583L121.149 34.325Z" fill="white"></path>
-</svg></svg></g></g><defs><clipPath id="SvgjsClipPath1060"><rect width="1000" height="1000" x="0" y="0" rx="350" ry="350"></rect></clipPath></defs></svg></g></svg>
+  <g id="quest-pass-icon" transform="translate(1.5, 0)">
+    <!-- Top Ticket (#38B6FF, -18deg) -->
+    <g transform="translate(72, 53) rotate(-18)">
+      <path d="M -18 -16 L 12 -16 A 4.5 4.5 0 0 0 21 -16 L 34 -16 Q 39 -16 39 -11 L 39 11 Q 39 16 34 16 L 21 16 A 4.5 4.5 0 0 0 12 16 L -18 16 Q -23 16 -23 11 L -23 -11 Q -23 -16 -18 -16 Z"
+            fill="#38B6FF" stroke="#1C2A3A" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="14.5" y="-8.5" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+      <rect x="14.5" y="2" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Bottom Ticket (#38B6FF, +18deg) -->
+    <g transform="translate(72, 87) rotate(18)">
+      <path d="M -18 -16 L 12 -16 A 4.5 4.5 0 0 0 21 -16 L 34 -16 Q 39 -16 39 -11 L 39 11 Q 39 16 34 16 L 21 16 A 4.5 4.5 0 0 0 12 16 L -18 16 Q -23 16 -23 11 L -23 -11 Q -23 -16 -18 -16 Z"
+            fill="#38B6FF" stroke="#1C2A3A" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="14.5" y="-8.5" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+      <rect x="14.5" y="2" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Middle Ticket (#2A5242, 0deg) -->
+    <g transform="translate(75, 70)">
+      <path d="M -18 -16 L 12 -16 A 4.5 4.5 0 0 0 21 -16 L 34 -16 Q 39 -16 39 -11 L 39 11 Q 39 16 34 16 L 21 16 A 4.5 4.5 0 0 0 12 16 L -18 16 Q -23 16 -23 11 L -23 -11 Q -23 -16 -18 -16 Z"
+            fill="#2A5242" stroke="#1C2A3A" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="14.5" y="-8.5" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+      <rect x="14.5" y="2" width="4" height="6.5" rx="2" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Skyrim-inspired Gold Quest Marker (#F5B027) -->
+    <path d="M 45.5 23.8 Q 51 18 56.5 23.8 L 74.5 43.2 Q 79 48 76.2 54.0 L 54.4 115.5 Q 51 122 47.6 115.5 L 25.8 54.0 Q 23 48 27.5 43.2 Z"
+          fill="#F5B027" stroke="#1C2A3A" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Inner Waypoint Diamond Cutout (#1C2A3A) -->
+    <path d="M 51 42 L 61 54 L 51 78 L 41 54 Z"
+          fill="#1C2A3A" stroke="#1C2A3A" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -114,10 +114,12 @@ export interface Config {
   globals: {
     header: Header;
     footer: Footer;
+    'site-media': SiteMedia;
   };
   globalsSelect: {
     header: HeaderSelect<false> | HeaderSelect<true>;
     footer: FooterSelect<false> | FooterSelect<true>;
+    'site-media': SiteMediaSelect<false> | SiteMediaSelect<true>;
   };
   locale: null;
   widgets: {
@@ -1730,6 +1732,20 @@ export interface Footer {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-media".
+ */
+export interface SiteMedia {
+  id: number;
+  heroPhoto?: (number | null) | Media;
+  gamingPhoto?: (number | null) | Media;
+  aboutPhoto?: (number | null) | Media;
+  questPhoto?: (number | null) | Media;
+  streamPhoto?: (number | null) | Media;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "header_select".
  */
 export interface HeaderSelect<T extends boolean = true> {
@@ -1770,6 +1786,20 @@ export interface FooterSelect<T extends boolean = true> {
             };
         id?: T;
       };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-media_select".
+ */
+export interface SiteMediaSelect<T extends boolean = true> {
+  heroPhoto?: T;
+  gamingPhoto?: T;
+  aboutPhoto?: T;
+  questPhoto?: T;
+  streamPhoto?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

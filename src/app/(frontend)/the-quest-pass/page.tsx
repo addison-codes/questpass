@@ -3,6 +3,8 @@ import { GOAL_2027, PASS_TIERS_2027, ZEFFY_DONATE_URL } from '@/lib/siteConfig'
 import clsx from 'clsx'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { getPayload } from 'payload'
+import configPromise from '@payload-config'
 
 export const metadata: Metadata = {
   title: 'The Quest Pass',
@@ -12,7 +14,12 @@ export const metadata: Metadata = {
 
 const formattedGoal = `$${GOAL_2027.toLocaleString('en-US')}`
 
-export default function TheQuestPassPage() {
+export default async function TheQuestPassPage() {
+  const payload = await getPayload({ config: configPromise })
+  const siteMedia = await payload.findGlobal({
+    slug: 'site-media',
+    depth: 1,
+  })
   return (
     <main className="flex-1">
       {/* HERO */}
@@ -35,6 +42,7 @@ export default function TheQuestPassPage() {
             <MediaFrame
               aspect="4/3"
               badge="Stock Photo · 4:3"
+              media={siteMedia.questPhoto}
               badgeClassName="bg-quest-gold text-on-quest-gold"
               title="Kids playing at children's museum"
               caption="Tickets, parking, and snacks already handled"

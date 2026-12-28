@@ -1,12 +1,9 @@
 import { MediaFrame } from '@/components/MediaFrame'
-import {
-  GOAL_2027,
-  LIGHT_INITIATIVE_URL,
-  PLAY_PILLARS,
-  ZEFFY_DONATE_URL,
-} from '@/lib/siteConfig'
+import { GOAL_2027, LIGHT_INITIATIVE_URL, PLAY_PILLARS, ZEFFY_DONATE_URL } from '@/lib/siteConfig'
+import configPromise from '@payload-config'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { getPayload } from 'payload'
 
 export const metadata: Metadata = {
   title: 'Quest Pass Charities — Give a Family a Day to Just Play',
@@ -16,7 +13,12 @@ export const metadata: Metadata = {
 
 const formattedGoal = `$${GOAL_2027.toLocaleString('en-US')}`
 
-export default function HomePage() {
+export default async function HomePage() {
+  const payload = await getPayload({ config: configPromise })
+  const siteMedia = await payload.findGlobal({
+    slug: 'site-media',
+    depth: 1,
+  })
   return (
     <main className="flex-1">
       {/* 1. HERO SECTION */}
@@ -113,6 +115,8 @@ export default function HomePage() {
             <MediaFrame
               aspect="16/9"
               offsetColor="gold"
+              media={siteMedia.heroPhoto}
+              alt="Family smiling together on a sunny zoo outing"
               badge="Stock Photo · 16:9"
               badgeClassName="bg-play-blue text-on-play-blue"
               showSparkle

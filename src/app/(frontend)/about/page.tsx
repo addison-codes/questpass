@@ -1,6 +1,8 @@
 import { MediaFrame } from '@/components/MediaFrame'
 import { PLAY_PILLARS } from '@/lib/siteConfig'
 import type { Metadata } from 'next'
+import { getPayload } from 'payload'
+import configPromise from '@payload-config'
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -8,7 +10,12 @@ export const metadata: Metadata = {
     'Meet Addison and Alix Wanlass and learn why Quest Pass Charities is built around PLAY for foster, adoptive, and kinship families.',
 }
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const payload = await getPayload({ config: configPromise })
+  const siteMedia = await payload.findGlobal({
+    slug: 'site-media',
+    depth: 1,
+  })
   return (
     <main className="flex-1">
       {/* FOUNDERS STORY */}
@@ -19,6 +26,7 @@ export default function AboutPage() {
               <MediaFrame
                 aspect="1/1"
                 offsetColor="blue"
+                media={siteMedia.aboutPhoto}
                 badge="Stock / Founder Photo · 1:1"
                 badgeClassName="bg-forest-green text-on-forest-green"
                 title="Addison & Alix Wanlass"

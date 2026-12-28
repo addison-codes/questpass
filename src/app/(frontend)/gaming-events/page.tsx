@@ -1,6 +1,8 @@
 import { MediaFrame } from '@/components/MediaFrame'
 import { CONTACT_EMAIL, STREAM_MILESTONES } from '@/lib/siteConfig'
 import type { Metadata } from 'next'
+import { getPayload } from 'payload'
+import configPromise from '@payload-config'
 
 export const metadata: Metadata = {
   title: 'Gaming & Events',
@@ -8,7 +10,12 @@ export const metadata: Metadata = {
     'Turn game night into a real-world quest. Partner with Quest Pass Charities for charity streams, tournaments, and community game nights.',
 }
 
-export default function GamingEventsPage() {
+export default async function GamingEventsPage() {
+  const payload = await getPayload({ config: configPromise })
+  const siteMedia = await payload.findGlobal({
+    slug: 'site-media',
+    depth: 1,
+  })
   return (
     <main className="flex-1">
       {/* GAMING HERO (Play Blue Accent) */}
@@ -45,6 +52,7 @@ export default function GamingEventsPage() {
             <MediaFrame
               aspect="16/9"
               badge="Stock Photo · 16:9"
+              media={siteMedia.streamPhoto}
               badgeClassName="bg-play-blue text-on-play-blue"
               title="Community LAN & charity stream"
               caption="Creators, co-op nights, and local tournaments"
